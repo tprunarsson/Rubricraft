@@ -6,15 +6,15 @@
     <meta name="theme-color" content="#f8faf7" />
     <meta
       name="description"
-      content="Rubricraft is a free desktop app for grading Canvas assignments with rubrics, with optional drafts from Claude. You approve every grade."
+      content="Rubricraft is a free desktop app for grading Canvas assignments and imported Inspera exams with rubrics and optional drafts from Claude."
     />
     <meta
       property="og:title"
-      content="Rubricraft — rubric grading for Canvas"
+      content="Rubricraft — rubric grading for Canvas and Inspera"
     />
     <meta
       property="og:description"
-      content="A free desktop app for grading Canvas assignments with rubrics."
+      content="A free desktop app for grading Canvas assignments and imported Inspera exams with rubrics."
     />
     <meta
       property="og:image"
@@ -24,7 +24,7 @@
     <link rel="icon" type="image/svg+xml" href="assets/rubricraft-mark.svg" />
     <link rel="apple-touch-icon" href="assets/rubricraft-icon.png" />
     <link rel="stylesheet" href="style.css" />
-    <title>Rubricraft — rubric grading for Canvas</title>
+    <title>Rubricraft — rubric grading for Canvas and Inspera</title>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -45,11 +45,11 @@
     <main id="main">
       <section class="hero container" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <h1 id="hero-title">Rubric grading for Canvas.</h1>
+          <h1 id="hero-title">Rubric grading for Canvas and Inspera.</h1>
           <p class="hero-lead">
             A free desktop app for teachers. Grade one rubric item at a time
-            across all students, reuse your remarks, and send approved grades
-            back to Canvas.
+            across all submissions, reuse your remarks, and review every final
+            grade.
           </p>
           <p class="hero-description">
             Claude can draft grades for you to check, with the student's work
@@ -66,7 +66,7 @@
         aria-labelledby="workflow-title"
       >
         <div class="section-heading">
-          <h2 id="workflow-title">How it works</h2>
+          <h2 id="workflow-title">How it works in Canvas</h2>
         </div>
         <ol class="workflow-list">
           <li>
@@ -95,6 +95,39 @@
                 You see exactly what each student will receive. Nothing goes to
                 Canvas until you approve it. A grade already in Canvas is
                 replaced only if you choose to.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section
+        class="workflow container"
+        id="inspera"
+        aria-labelledby="inspera-title"
+      >
+        <div class="section-heading">
+          <h2 id="inspera-title">Inspera exams</h2>
+          <p>Grade exported exams on your computer.</p>
+        </div>
+        <ol class="workflow-list">
+          <li>
+            <div>
+              <h3>Import an exam folder</h3>
+              <p>
+                Open <strong>Inspera exams</strong> in the course list and
+                choose <strong>Add Inspera folder</strong>. Rubricraft groups
+                PDFs and scanned answer sheets by candidate number.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Grade and export to Excel</h3>
+              <p>
+                Create a rubric and review each candidate's work. Choose
+                <strong>Export grades (Excel)</strong> to get a workbook with
+                points, feedback and approval status for entering grades
+                manually in Inspera.
               </p>
             </div>
           </li>
@@ -158,10 +191,10 @@
           <li>
             <h3>Optional drafts from Claude</h3>
             <p>
-              Claude drafts one rubric item or every item for a submission, with
-              scores and feedback using your remarks. You review every draft
-              with the student's work beside the rubric; nothing counts until
-              you approve it.
+              Ask Claude to draft one rubric item, a whole submission or a batch
+              of submissions. You preview which work the batch will include,
+              review the drafts, and decide which to use. You still approve each
+              final grade.
             </p>
           </li>
           <li>
@@ -185,8 +218,8 @@
           <li>
             <h3>Claude only reads</h3>
             <p>
-              Claude gets the submission and your rubric, and nothing else. It
-              has no tools: it cannot run code, browse the web or open other
+              For a grading draft, Claude reads the selected student work and
+              grading context. It cannot run code, browse the web or open other
               files on your computer.
             </p>
           </li>
@@ -294,14 +327,14 @@
           <div>
             <h2 id="desktop-title">Runs on your computer</h2>
             <p class="desktop-lead">
-              Submissions and your grading are stored on your computer. Only
-              Canvas and, if you ask for a draft, Anthropic receive anything.
+              Rubricraft stores downloaded submissions, rubrics and grading data
+              on your computer.
             </p>
           </div>
           <div class="desktop-details">
             <p>
-              Asking Claude for a draft sends that student's work and your
-              rubric to Anthropic, using your own Claude account.
+              Asking Claude for a grading draft sends the selected student work
+              and grading context to Anthropic through your own Claude account.
             </p>
           </div>
         </div>
@@ -312,14 +345,6 @@
         </div>
         <div>
           <ul class="method-list preview-list">
-            <li>
-              <h3>Drafts for the whole class at once</h3>
-              <p>
-                Today Claude drafts one submission at a time. Next, it will
-                draft every submission and group students by how they meet each
-                rubric item, so you can review similar answers together.
-              </p>
-            </li>
             <li>
               <h3>What the class found hard</h3>
               <p>
@@ -354,8 +379,9 @@
           <ul>
             <li>Try it first on a test course or a past course.</li>
             <li>
-              You need a Canvas access token: in Canvas, open Account › Settings
-              › New access token.
+              The course list currently requires a Canvas connection, including
+              for Inspera imports. In Canvas, open Account › Settings › New
+              access token.
             </li>
             <li>
               For drafts, install Claude Code and sign in with your Claude
